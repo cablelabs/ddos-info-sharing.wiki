@@ -1,6 +1,6 @@
 The Data Ingest service provides a way for users upload attack data to the servers.
 
-To upload data, create a JSON packet that conforms to the [data ingester payload schema](https://github.com/cablelabs/ddos-info-sharing/blob/master/schemas/json/Data%20Ingester%20Payload%20Schema.json), then send the packet to the following URI:
+To upload data, create a JSON packet that conforms to the [data ingester payload schema](https://github.com/cablelabs/ddos-info-sharing/blob/master/schemas/json/Data%20Ingester%20Payload%20Schema.json), then send the packet through a POST request to the following URI:
 
 https://dis-demo2.cablelabs.com/api/v1/data_ingester_resource/?username=XXX&api_key=YYY
 
