@@ -1,6 +1,10 @@
 The current version of the web interface can be found [here](https://dis-demo2.cablelabs.com).
 
-The web interface allows users to view data on IP addresses that they have permission to see, and view Events they have submitted.
+The web interface allows users to view data on IP addresses that they have permission to see, and view Events they have submitted. To view your IP addresses, click on the gear icon in the upper-left corner of the interface, then click on "IPs". You may have to scroll down to see the words "IPs". To view Events you've submitted, click on the same gear icon, and then click "Events".
+
+You can also reset your password by clicking "Reset Password" in the same left-hand bar that appears when you click the gear icon, and following the instructions provided.
+
+If you would like to create a new account, contact a team member and request a new account.
 
 ### API Key
 
