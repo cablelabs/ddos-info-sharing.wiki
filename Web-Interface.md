@@ -13,3 +13,7 @@ If you would like to create a new account, contact a team member and request a n
 ### API Key
 
 To obtain your API key, click on the gear icon, click on “My CRITs”, click the tab “My API Keys”, and click the button “View Key” on the line with your default key.
+
+### Enable Email Notifications
+
+To enable email notifications, click the gear icon, click on “My CRITs”, click on the “Preferences” tab, and click next to the “Email Notifications” setting to toggle the setting on or off as desired. When this setting is turned on, users will receive emails on a daily basis providing statistics on the amount of data they uploaded in the last 24 hours. They will also receive another email on a weekly basis providing statistics about the overall system.
